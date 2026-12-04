@@ -590,3 +590,8 @@ ceomutual.com.mx
 nowfromhome.com
 correos.cl-app.beer
 proxy.proxiware.com
+budget.digiproxy.cc
+fra-web-01.ip-141-95-85.eu
+mobile.digiproxy.cc
+ns3211502.ip-141-95-85.eu
+resi.digiproxy.cc
