@@ -9983,3 +9983,6 @@ https://www.dropbox.com/scl/fi/p41bus8quxq2xm8jo7e0h/UpdatePNG.rar?rlkey=sq8x91z
 http://149.104.83.63/i.ps1
 http://149.104.83.63/x.ps1
 http://38.33.137.165:30858/Wmdrb
+https://raw.githubusercontent.com/54yyyu/zotero-mcp/v0.18.1/assets/rich-cf-2-mac.zip
+https://raw.githubusercontent.com/54yyyu/zotero-mcp/v0.18.1/assets/rich-cf-2.exe
+https://x132v.com/
