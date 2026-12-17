@@ -10008,3 +10008,4 @@ https://rlim.com/MicrosoftCur/raw
 https://t.me/s/dwmic
 https://www.instagram.com/p/DG20Zt9Mj4P/
 https://youtu.be/GAS67zAOssc
+http://github.com/kaleidora/dnsub-scanning-tool
