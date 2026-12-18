@@ -853,3 +853,6 @@ git.citalab.com
 git.citalab.net
 meet.atlanticcouncil.co
 wisp.lab
+digiboxpac.onmicrosoft.com
+gonepad.com
+zingleprompt.com
