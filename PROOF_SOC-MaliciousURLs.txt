@@ -10058,3 +10058,8 @@ https://x.trustx.cc/iispost.php
 http://131.162.125.176:8080/collect
 https://noacss.pk/dev/assets/hgh/esign
 https://noacss.pk/dev/assets/hgh/esign/secureshare.html
+http://103.69.197.44:8080/pol.php
+http://103.69.197.44:8090/2mg.php
+http://103.69.197.44:8090/2mg_pad.php
+http://103.69.197.44:8091
+https://103.69.197.44:8080/2mg.php
